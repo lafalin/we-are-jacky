@@ -61,4 +61,5 @@ let c=document.createElement('i');c.style.cssText='left:'+x+'%;font-size:min('+s
 document.querySelector('#share').onclick=async()=>{
 let url=location.href.split('#')[0],message=document.querySelector('#status');
 try{if(navigator.share)await navigator.share({title:document.title,url});else{await navigator.clipboard.writeText(url);message.textContent='Link copied.'}}catch(e){if(e.name!=='AbortError')message.textContent=url}}
-</script></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6d5228b4b58d45409cf13baae92ab558"}'></script><!-- End Cloudflare Web Analytics -->
+</html>
